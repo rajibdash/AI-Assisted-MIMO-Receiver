@@ -9,3 +9,8 @@
   and noise realizations and recording configuration with metrics.
 - Add coding, channel estimation, frequency selectivity, and protocol-specific
   PUCCH/PUSCH behavior as separate, independently testable components.
+
+## Reference papers
+
+Reference PDFs live in [`papers/`](papers/README.md), e.g.
+[`papers/2510.20363v1.pdf`](papers/2510.20363v1.pdf).

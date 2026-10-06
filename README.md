@@ -56,6 +56,7 @@ full link-level evaluation framework.
 ├── baselines/                 # Classical ZF and MMSE detectors
 ├── configs/                   # JSON experiment templates
 ├── docs/                      # Design and implementation notes
+│   └── papers/                # Reference PDFs (see docs/papers/README.md)
 ├── mlops/                     # Lightweight local JSONL experiment tracking
 ├── scripts/                   # Training and baseline-evaluation entrypoints
 ├── src/mimo_receiver/
@@ -123,6 +124,9 @@ The research direction is inspired by:
 
 > “A Transformer Inspired AI-based MIMO receiver,” arXiv:2510.20363v1, 2025.
 > [https://arxiv.org/abs/2510.20363](https://arxiv.org/abs/2510.20363)
+> (local copy: [`docs/papers/2510.20363v1.pdf`](docs/papers/2510.20363v1.pdf))
+
+See [`docs/papers/README.md`](docs/papers/README.md) for all reference papers.
 
 This repository is independent implementation scaffolding inspired by that
 work. It is not the authors' official implementation and does not claim to
