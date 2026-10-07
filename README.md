@@ -127,7 +127,7 @@ The research direction is inspired by:
 > (local copy: [`docs/papers/2510.20363v1.pdf`](docs/papers/2510.20363v1.pdf))
 
 See [`docs/papers/README.md`](docs/papers/README.md) for all reference papers.
-> https://www.sharetechnote.com/html/5G/5G_LTM.html
+
 
 This repository is independent implementation scaffolding inspired by that
 work. It is not the authors' official implementation and does not claim to
